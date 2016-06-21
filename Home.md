@@ -4,3 +4,5 @@ https://hieusensei.com/typescript-can-ban
 
 https://github.com/rangle/typescript-react-redux-starter
 http://jaysoo.ca/2015/09/26/typed-react-and-redux/
+
+https://github.com/jaysoo/todomvc-redux-react-typescript
